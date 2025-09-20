@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Uzay Meraklıları</title>
+    <link rel="stylesheet" href="css/stil.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <style>
+      #apple li a:hover{
+        background-color: gray;
+      }
+      .card:hover{
+        box-shadow: 1px 1px 20px paleturquoise;
+      }
+    </style>
+  </head>
+  <body style="background-color: black; color: white;">
+    <header>
+      <div class="container">
+          <div class="row">
+              <div class="col-10">
+                  <h1 align="center"><a href="anasayfa.html"><b>GÜNEŞ SİSTEMİMİZ</b></a></h1></div>
+              <div class="col-2">
+                  <nav class="navbar navbar-expand-lg float-end">
+                  <div class="container-fluid">
+                          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: white;">
+                            MENÜ
+                          </a>
+                          <ul class="dropdown-menu" style="background-color: black;"  id="apple">
+                            <li><a class="dropdown-item" href="kayıtol.html"  style="color: white;">Kayıt Ol</a></li>
+                            <li><a class="dropdown-item" href="üyegirişi.html" style="color: white;">Üye Girişi</a></li>
+                          </ul>
+                  </div>
+                </nav></div>
+          </div>
+      </div>
+      </header>
+      <article>
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <h2><i>KAYIT OL</i></h2>
+              <hr>
+            </div>
+          </div>
+        </div>
+       <form>
+        <div class="container">
+          <div class="row">
+              <div class="col-3"></div>
+              <div class="col-6" id="arkaplan"><h6><i>Adınız:</i></h6>
+                  <div class="form-floating mb-3">
+                      <input type="text" class="form-control" id="floatingInput">
+                      <label for="floatingInput">Ad</label>
+                    </div>
+                    <h6><i>Soyadınız:</i></h6>
+                  <div class="form-floating mb-3">
+                      <input type="text" class="form-control" id="floatingInput">
+                      <label for="floatingInput">Soyad</label>
+                    </div>
+                    <h6><i>E-mailiniz:</i></h6>
+                  <div class="form-floating mb-3">
+                      <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com">
+                      <label for="floatingInput">E-mail</label>
+                    </div>
+                    <div class="form-floating"><h6><i>Şifre:</i></h6>
+                      <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                      <label for="floatingPassword"></label>
+                    </div>
+                    <div class="form-floating"><h6><i>Tekrar Şifre:</i></h6>
+                      <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                      <label for="floatingPassword"></label>
+                    </div>
+                    <br>
+                    <input class="btn btn-dark" type="submit" value="Kayıt Ol" style="float: right;">
+              </div>
+              <div class="col-3"></div>
+       </form>
+       <footer style="margin-top: 15px;">
+        <div class="container">
+          <div class="row">
+            <div class="col-4"><h3>Kaynakça</h3><p><a href="https://tr.wikipedia.org/wiki/Gezegen" class="link-light link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">tr.wikipedia.org</a></p><br><br><br><br></div>
+            <div class="col-4"><h3>İletişim</h3><h6>E-posta</h6><a href="betulgenc@gmail.com" class="link-light link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">betulgenc618@gmail.com</a></p></div>
+            <div class="col-4"><h3>Yorumlar</h3>
+              <form>
+              <div class="form-floating">
+              <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2" style="height: 100px"></textarea>
+              <label for="floatingTextarea2">Yorumlar..</label>
+              <br>
+              <input class="btn btn-dark" type="submit" value="Gönder" style="float: right;">
+              </form>
+            </div></div>
+          </div>
+        </div>
+      </footer>
+      </article>
+      <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js" integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+" crossorigin="anonymous"></script>
+</body>
+</html>
